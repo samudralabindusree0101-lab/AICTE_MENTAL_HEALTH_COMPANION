@@ -315,13 +315,13 @@ if user_input:
         messages.append(msg)
 
     try:
-
         response = client.chat.completions.create(
-            model="llama-3.3-70b-versatile",
-            messages=messages,
-            temperature=0.9,
-            max_tokens=500
+        model="openai/gpt-oss-120b",
+        messages=messages,
+        temperature=0.9,
+        max_tokens=500
         )
+ 
 
         ai_response = response.choices[0].message.content
 
