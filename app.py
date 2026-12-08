@@ -8,7 +8,7 @@ from datetime import datetime
 from groq import Groq
 
 client = Groq(
-    api_key="YOUR_API_KEY"
+    api_key=st.secrets["GROQ_API_KEY"]
 )
 st.set_page_config(page_title="Mental Health Companion", page_icon="🧠")
 
